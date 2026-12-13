@@ -42,6 +42,17 @@ export function Footer() {
             <span className="sr-only">{info.footerLoveWord}</span>{" "}
             {info.footerFor}
           </p>
+          <p className="mt-1.5 text-xs font-medium text-stone-600 sm:text-sm dark:text-stone-400">
+            {info.footerContactPrefix}{" "}
+            <span aria-hidden="true">·</span>{" "}
+            <a
+              href={info.footerPhoneHref}
+              dir="ltr"
+              className="inline-block font-semibold text-blood-700 underline-offset-2 hover:underline dark:text-rose-400"
+            >
+              {info.footerPhoneDisplay}
+            </a>
+          </p>
           <p className="mx-auto mt-2 max-w-xl text-xs leading-relaxed text-stone-600 sm:text-sm dark:text-stone-400">
             {info.disclaimer}
           </p>

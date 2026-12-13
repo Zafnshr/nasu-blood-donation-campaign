@@ -12,6 +12,9 @@ export const CAMPAIGN_INFO_BY_LOCALE: Record<
     footerMadeWith: string;
     footerLoveWord: string;
     footerFor: string;
+    footerContactPrefix: string;
+    footerPhoneDisplay: string;
+    footerPhoneHref: string;
   }
 > = {
   ar: {
@@ -25,6 +28,9 @@ export const CAMPAIGN_INFO_BY_LOCALE: Record<
     footerMadeWith: "صُنع بـ",
     footerLoveWord: "حب",
     footerFor: "لحملة NASU للتبرع بالدم",
+    footerContactPrefix: "تطوير: عبدالرحمن هاني",
+    footerPhoneDisplay: "+20 109 650 1637",
+    footerPhoneHref: "tel:+201096501637",
   },
   en: {
     brand: "NASU Blood Drive",
@@ -38,6 +44,9 @@ export const CAMPAIGN_INFO_BY_LOCALE: Record<
     footerMadeWith: "Made with",
     footerLoveWord: "love",
     footerFor: "for the NASU Blood Donation Campaign",
+    footerContactPrefix: "Built by Abdelrahman Hani",
+    footerPhoneDisplay: "+20 109 650 1637",
+    footerPhoneHref: "tel:+201096501637",
   },
 };
 
